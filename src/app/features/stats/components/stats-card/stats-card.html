@@ -1,0 +1,13 @@
+<div class="bg-surface rounded-2xl p-4 flex items-center gap-4">
+    <div *ngIf="icon" class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center" [ngClass]="colorClass">
+        <span class="material-symbols-rounded text-2xl">{{ icon }}</span>
+    </div>
+
+    <div class="flex-1">
+        <h3 class="text-sm text-gray-400 font-medium">{{ title }}</h3>
+        <div class="flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-white">{{ value }}</span>
+            <span *ngIf="subtitle" class="text-xs text-gray-500">{{ subtitle }}</span>
+        </div>
+    </div>
+</div>

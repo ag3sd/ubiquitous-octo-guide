@@ -1,0 +1,17 @@
+<div class="w-full flex items-end justify-between gap-2" [style.height]="height">
+    <div *ngFor="let item of data" class="flex flex-col items-center gap-2 flex-1 group">
+        <!-- Tooltip -->
+        <div
+            class="opacity-0 group-hover:opacity-100 transition-opacity absolute -mt-8 bg-surface-light px-2 py-1 rounded text-xs text-white whitespace-nowrap z-10 pointer-events-none">
+            {{ item.value }}%
+        </div>
+
+        <!-- Bar -->
+        <div class="w-full max-w-[12px] rounded-t-full transition-all duration-500 ease-out relative"
+            [style.height]="getHeight(item.value)" [ngClass]="item.color || barColor">
+        </div>
+
+        <!-- Label -->
+        <span class="text-[10px] text-gray-500 font-medium uppercase">{{ item.label }}</span>
+    </div>
+</div>

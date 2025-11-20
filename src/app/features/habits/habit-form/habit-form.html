@@ -1,0 +1,146 @@
+<div class="min-h-screen bg-background pb-20">
+    <!-- Header -->
+    <!-- Header -->
+    <header class="flex items-center justify-between p-4 bg-surface shadow-md sticky top-0 z-10">
+        <div class="flex items-center gap-3">
+            <button (click)="onCancel()" class="p-2 -ml-2 rounded-full hover:bg-white/10">
+                <span class="material-symbols-rounded">arrow_back</span>
+            </button>
+            <h1 class="text-xl font-bold">{{ isEditMode() ? 'Edit Habit' : 'New Habit' }}</h1>
+        </div>
+        <div class="flex items-center gap-2">
+            <button *ngIf="isEditMode()" (click)="onDelete()"
+                class="p-2 rounded-full text-red-500 hover:bg-red-500/10 transition-colors">
+                <span class="material-symbols-rounded">delete</span>
+            </button>
+            <button (click)="onSubmit()" [disabled]="habitForm.invalid"
+                class="px-4 py-2 text-sm font-medium text-white bg-primary rounded-lg hover:bg-blue-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
+                {{ isEditMode() ? 'Update' : 'Save' }}
+            </button>
+        </div>
+    </header>
+
+    <form [formGroup]="habitForm" class="p-4 flex flex-col gap-6 max-w-md mx-auto">
+
+        <!-- Title & Description -->
+        <div class="flex flex-col gap-4 bg-surface p-4 rounded-2xl">
+            <div class="flex flex-col gap-1">
+                <label class="text-sm text-gray-400">Name</label>
+                <input type="text" formControlName="title" placeholder="e.g., Drink Water"
+                    class="bg-transparent border-b border-gray-700 py-2 text-lg focus:border-primary focus:outline-none transition-colors">
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label class="text-sm text-gray-400">Description (Optional)</label>
+                <input type="text" formControlName="description" placeholder="e.g., 8 glasses daily"
+                    class="bg-transparent border-b border-gray-700 py-2 text-sm focus:border-primary focus:outline-none transition-colors">
+            </div>
+        </div>
+
+        <!-- Category -->
+        <div class="flex flex-col gap-3 bg-surface p-4 rounded-2xl">
+            <div class="flex items-center justify-between">
+                <label class="text-sm text-gray-400">Category</label>
+                <button type="button" (click)="toggleCategoryManager()" data-testid="manage-categories-btn"
+                    class="text-xs text-primary font-medium">
+                    {{ showCategoryManager() ? 'Done' : 'Manage' }}
+                </button>
+            </div>
+
+            <app-category-manager *ngIf="showCategoryManager()" class="mb-2"></app-category-manager>
+
+            <div class="flex flex-wrap gap-2">
+                <button type="button" (click)="habitForm.patchValue({ categoryId: '' })"
+                    class="px-3 py-1 rounded-full text-sm font-medium border transition-colors"
+                    [class.bg-white]="!habitForm.value.categoryId" [class.text-black]="!habitForm.value.categoryId"
+                    [class.border-transparent]="!habitForm.value.categoryId"
+                    [class.bg-transparent]="habitForm.value.categoryId"
+                    [class.text-gray-400]="habitForm.value.categoryId"
+                    [class.border-gray-700]="habitForm.value.categoryId">
+                    None
+                </button>
+
+                <button *ngFor="let cat of categories()" type="button"
+                    (click)="habitForm.patchValue({ categoryId: cat.id })"
+                    class="px-3 py-1 rounded-full text-sm font-medium flex items-center gap-2 transition-all border border-transparent"
+                    [style.background-color]="habitForm.value.categoryId === cat.id ? cat.color : cat.color + '20'"
+                    [style.color]="habitForm.value.categoryId === cat.id ? 'white' : cat.color"
+                    [class.ring-2]="habitForm.value.categoryId === cat.id"
+                    [class.ring-offset-2]="habitForm.value.categoryId === cat.id"
+                    [class.ring-offset-surface]="habitForm.value.categoryId === cat.id">
+                    <span class="material-symbols-rounded text-base">{{ cat.icon }}</span>
+                    {{ cat.name }}
+                </button>
+            </div>
+        </div>
+
+        <!-- Color Picker -->
+        <div class="flex flex-col gap-3 bg-surface p-4 rounded-2xl">
+            <label class="text-sm text-gray-400">Color</label>
+            <div class="grid grid-cols-8 gap-3">
+                <button *ngFor="let c of colors" type="button" (click)="habitForm.patchValue({ color: c })"
+                    class="w-8 h-8 rounded-full flex items-center justify-center transition-transform hover:scale-110"
+                    [style.background-color]="c">
+                    <span *ngIf="habitForm.value.color === c"
+                        class="material-symbols-rounded text-white text-sm">check</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Icon Picker -->
+        <div class="flex flex-col gap-3 bg-surface p-4 rounded-2xl">
+            <label class="text-sm text-gray-400">Icon</label>
+            <div class="grid grid-cols-5 gap-3">
+                <button *ngFor="let i of icons" type="button" (click)="habitForm.patchValue({ icon: i })"
+                    class="w-10 h-10 rounded-xl flex items-center justify-center transition-colors border border-transparent"
+                    [class.bg-primary]="habitForm.value.icon === i" [class.bg-white-5]="habitForm.value.icon !== i"
+                    [class.bg-opacity-20]="habitForm.value.icon === i">
+                    <span class="material-symbols-rounded text-xl"
+                        [style.color]="habitForm.value.icon === i ? habitForm.value.color : '#9ca3af'">
+                        {{ i }}
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Frequency & Target -->
+        <div class="flex flex-col gap-4 bg-surface p-4 rounded-2xl">
+            <div class="flex flex-col gap-2">
+                <label class="text-sm text-gray-400">Frequency</label>
+                <div class="flex bg-background rounded-lg p-1">
+                    <button type="button" (click)="habitForm.patchValue({ frequency: 'daily' })"
+                        class="flex-1 py-2 text-sm rounded-md transition-colors"
+                        [class.bg-surface]="habitForm.value.frequency === 'daily'"
+                        [class.text-primary]="habitForm.value.frequency === 'daily'">
+                        Daily
+                    </button>
+                    <button type="button" (click)="habitForm.patchValue({ frequency: 'weekly' })"
+                        class="flex-1 py-2 text-sm rounded-md transition-colors"
+                        [class.bg-surface]="habitForm.value.frequency === 'weekly'"
+                        [class.text-primary]="habitForm.value.frequency === 'weekly'">
+                        Weekly
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+                <label class="text-sm text-gray-400">Target per day</label>
+                <div class="flex items-center gap-4">
+                    <button type="button"
+                        (click)="habitForm.patchValue({ targetCount: (habitForm.value.targetCount || 1) - 1 })"
+                        [disabled]="(habitForm.value.targetCount || 1) <= 1"
+                        class="w-10 h-10 rounded-full bg-background flex items-center justify-center hover:bg-gray-800 disabled:opacity-50">
+                        <span class="material-symbols-rounded">remove</span>
+                    </button>
+                    <span class="text-xl font-medium w-8 text-center">{{ habitForm.value.targetCount }}</span>
+                    <button type="button"
+                        (click)="habitForm.patchValue({ targetCount: (habitForm.value.targetCount || 1) + 1 })"
+                        class="w-10 h-10 rounded-full bg-background flex items-center justify-center hover:bg-gray-800">
+                        <span class="material-symbols-rounded">add</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </form>
+</div>

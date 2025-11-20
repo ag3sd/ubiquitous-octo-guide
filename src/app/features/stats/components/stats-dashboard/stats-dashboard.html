@@ -1,0 +1,67 @@
+<div class="min-h-screen bg-background text-white font-roboto pb-20">
+    <!-- Top Bar -->
+    <header class="flex items-center justify-between p-4 bg-surface shadow-md mb-6">
+        <h1 class="text-xl font-bold tracking-wide">Analytics</h1>
+        <button class="p-2 rounded-full hover:bg-white/10">
+            <span class="material-symbols-rounded">more_vert</span>
+        </button>
+    </header>
+
+    <main class="container mx-auto max-w-md px-4 flex flex-col gap-6">
+        <!-- Habits Section -->
+        <section>
+            <h2 class="text-lg font-medium mb-4 flex items-center gap-2">
+                <span class="material-symbols-rounded text-primary">check_circle</span>
+                Habits
+            </h2>
+
+            <!-- Weekly Progress Chart -->
+            <div class="bg-surface rounded-2xl p-4 mb-4">
+                <h3 class="text-sm text-gray-400 font-medium mb-4">Last 7 Days</h3>
+                <app-chart-bar [data]="weeklyCompletion()" [height]="'120px'"></app-chart-bar>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+                <div class="grid grid-cols-2 gap-4">
+                    <app-stats-card title="Today" [value]="todaysCompletion() + '%'" icon="pie_chart"
+                        colorClass="text-blue-400">
+                    </app-stats-card>
+                    <app-stats-card title="Active" [value]="totalHabits()" icon="list" colorClass="text-purple-400">
+                    </app-stats-card>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <app-stats-card title="Best Streak" [value]="currentStreak()" icon="local_fire_department"
+                        colorClass="text-orange-400" subtitle="Current">
+                    </app-stats-card>
+                    <app-stats-card title="Perfect Days" [value]="perfectDays()" icon="emoji_events"
+                        colorClass="text-yellow-400">
+                    </app-stats-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Todos Section -->
+        <section>
+            <h2 class="text-lg font-medium mb-4 flex items-center gap-2">
+                <span class="material-symbols-rounded text-green-400">task_alt</span>
+                To-Do List
+            </h2>
+            <div class="grid grid-cols-1 gap-4">
+                <app-stats-card title="Completion Rate" [value]="todoCompletion() + '%'" icon="trending_up"
+                    colorClass="text-green-400">
+                </app-stats-card>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <app-stats-card title="Pending" [value]="pendingTodos().length" colorClass="text-yellow-400">
+                    </app-stats-card>
+
+                    <app-stats-card title="Completed" [value]="completedTodos().length" colorClass="text-gray-400">
+                    </app-stats-card>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <app-bottom-nav></app-bottom-nav>
+</div>

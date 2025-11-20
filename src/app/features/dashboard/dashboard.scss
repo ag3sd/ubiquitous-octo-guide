@@ -1,0 +1,81 @@
+/* iOS‑style vertical date picker */
+.date-picker {
+    flex: 1;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    position: relative;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    box-sizing: border-box;
+
+    /* Shift snap center up by 32px to align with viewport center (50vh) */
+    /* Container height is 100vh - 64px. Center is 50vh + 32px absolute. We want 50vh absolute. */
+    scroll-padding-bottom: 64px;
+
+    /* Padding to allow first/last dates to reach center */
+    /* Top: 50vh - 64px (header) - 40px (half button) */
+    padding-top: calc(50vh - 104px);
+    /* Bottom: 50vh - 40px (half button) */
+    padding-bottom: calc(50vh - 40px);
+}
+
+.date-button {
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+    height: 80px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ensure vertical centering */
+
+/* Fixed Gradient Overlay - doesn't scroll */
+.picker-gradient {
+    content: '';
+    position: fixed;
+    top: 64px;
+    /* Header height (h-16 = 4rem = 64px) */
+    left: 0;
+    width: 80px;
+    bottom: 0;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.8) 0%,
+            transparent 30%,
+            transparent 70%,
+            rgba(0, 0, 0, 0.8) 100%);
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* Fixed Center Selection Indicator - doesn't scroll */
+.picker-selection {
+    content: '';
+    position: fixed;
+    top: 50%;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    /* Increased to include day + date + month */
+    transform: translateY(-50%);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* Hide native scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

@@ -1,0 +1,20 @@
+<nav
+    class="fixed bottom-0 left-0 right-0 bg-surface border-t border-white/10 px-6 py-3 flex justify-between items-center z-20">
+    <button routerLink="/" class="flex flex-col items-center gap-1 transition-colors"
+        [class.text-primary]="isActive('/')" [class.text-gray-400]="!isActive('/')">
+        <span class="material-symbols-rounded">check_circle</span>
+        <span class="text-xs">Habits</span>
+    </button>
+
+    <button routerLink="/calendar" class="flex flex-col items-center gap-1 transition-colors"
+        [class.text-primary]="isActive('/calendar')" [class.text-gray-400]="!isActive('/calendar')">
+        <span class="material-symbols-rounded">calendar_today</span>
+        <span class="text-xs">Calendar</span>
+    </button>
+
+    <button routerLink="/stats" class="flex flex-col items-center gap-1 transition-colors"
+        [class.text-primary]="isActive('/stats')" [class.text-gray-400]="!isActive('/stats')">
+        <span class="material-symbols-rounded">bar_chart</span>
+        <span class="text-xs">Stats</span>
+    </button>
+</nav>

@@ -1,0 +1,12 @@
+<div class="p-4 pb-24">
+    <!-- Habits List -->
+    <div class="flex flex-col gap-3 pb-24" [@staggerList]="habits().length">
+        <app-habit-item *ngFor="let habit of habits()" [habit]="habit" (toggle)="onToggleHabit(habit.id)">
+        </app-habit-item>
+
+        <div *ngIf="habits().length === 0" class="text-center py-10 text-gray-500">
+            <span class="material-symbols-rounded text-4xl mb-2 block">inbox</span>
+            <p>No habits for this day</p>
+        </div>
+    </div>
+</div>

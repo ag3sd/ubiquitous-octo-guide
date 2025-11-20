@@ -1,0 +1,51 @@
+<div class="min-h-screen bg-background pb-20">
+    <!-- Header -->
+    <header class="p-4 bg-surface shadow-md sticky top-0 z-10 flex items-center justify-between">
+        <h1 class="text-xl font-bold tracking-wide">Calendar</h1>
+        <div class="flex items-center gap-2">
+            <button (click)="prevMonth()" class="p-2 rounded-full hover:bg-white/10">
+                <span class="material-symbols-rounded">chevron_left</span>
+            </button>
+            <span class="font-medium min-w-[100px] text-center">
+                {{ currentDate() | date:'MMMM yyyy' }}
+            </span>
+            <button (click)="nextMonth()" class="p-2 rounded-full hover:bg-white/10">
+                <span class="material-symbols-rounded">chevron_right</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Calendar Grid -->
+    <main class="p-4">
+        <!-- Weekday Headers -->
+        <div class="grid grid-cols-7 mb-2">
+            <div *ngFor="let day of weekDays" class="text-center text-sm text-gray-400 py-2">
+                {{ day }}
+            </div>
+        </div>
+
+        <!-- Days -->
+        <div class="grid grid-cols-7 gap-2">
+            <div *ngFor="let date of calendarDays()"
+                class="aspect-square rounded-xl flex flex-col items-center justify-center relative transition-colors cursor-pointer hover:bg-white/5"
+                (click)="selectDate(date)" [class.bg-surface]="isCurrentMonth(date)"
+                [class.opacity-30]="!isCurrentMonth(date)" [class.border-2]="isToday(date)"
+                [class.border-primary]="isToday(date)"
+                [class.bg-primary-10]="selectedDate().getTime() === date.getTime()"
+                [class.text-primary]="selectedDate().getTime() === date.getTime()">
+
+                <span class="text-sm font-medium">{{ date | date:'d' }}</span>
+
+                <!-- Completion Indicator -->
+                <div class="mt-1 flex gap-0.5">
+                    <div *ngIf="getCompletionStatus(date) === 'full'" class="w-1.5 h-1.5 rounded-full bg-green-500">
+                    </div>
+                    <div *ngIf="getCompletionStatus(date) === 'partial'" class="w-1.5 h-1.5 rounded-full bg-yellow-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <app-bottom-nav></app-bottom-nav>
+</div>

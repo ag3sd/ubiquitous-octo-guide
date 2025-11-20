@@ -1,0 +1,137 @@
+<div class="flex h-screen bg-background overflow-hidden">
+    <!-- Left Sidebar: Vertical Date List -->
+    <aside class="w-20 bg-surface/50 backdrop-blur-sm border-r border-white/10 flex flex-col relative">
+        <!-- Header -->
+        <div class="h-16 flex flex-col items-center justify-center border-b border-white/10 shrink-0 gap-0.5">
+            <span class="material-symbols-rounded text-primary text-xl">calendar_today</span>
+            <span class="text-[10px] font-medium text-gray-400">{{ currentYear() }}</span>
+        </div>
+
+        <!-- Scrollable Date List -->
+        <div #dateList class="date-picker no-scrollbar flex-1" (scroll)="onDateScroll()">
+            <!-- Buttons directly inside date-picker -->
+            <button *ngFor="let date of allDates(); trackBy: trackByDate" (click)="onSelectDate(date)"
+                [attr.data-date]="date.toISOString().split('T')[0]"
+                class="w-full flex flex-col items-center justify-center transition-all relative date-button"
+                [class.text-white]="isSelected(date)" [class.text-gray-400]="!isSelected(date)"
+                [class.hover:bg-white/5]="!isSelected(date)">
+
+                <!-- Today Indicator -->
+                <div *ngIf="isToday(date)" class="absolute top-1 right-2 w-1.5 h-1.5 rounded-full bg-primary"></div>
+
+                <span class="text-[10px] font-medium uppercase">{{ date | date:'EEE' }}</span>
+                <span class="text-xl font-bold">{{ date | date:'d' }}</span>
+                <span class="text-[9px] opacity-60">{{ date | date:'MMM' }}</span>
+            </button>
+        </div>
+
+        <!-- Fixed Gradient Overlay (doesn't scroll) -->
+        <div class="picker-gradient"></div>
+
+        <!-- Fixed Center Selection Indicator (doesn't scroll) -->
+        <div class="picker-selection"></div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col overflow-hidden">
+        <!-- Top Bar -->
+        <header class="h-16 px-4 bg-surface border-b border-white/10 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-3">
+                <h1 class="text-xl font-bold tracking-wide">HabitNow</h1>
+                <span class="text-sm text-gray-400">{{ selectedDate() | date:'EEEE, MMMM d' }}</span>
+            </div>
+            <button class="p-2 rounded-full hover:bg-white/10">
+                <span class="material-symbols-rounded">settings</span>
+            </button>
+        </header>
+
+        <!-- Content Area -->
+        <div class="flex-1 overflow-y-auto p-4 pb-24" (scroll)="onContentScroll($event)"
+            (touchstart)="onTouchStart($event)" (touchend)="onTouchEnd($event)" (mousedown)="onMouseDown($event)"
+            (mouseup)="onMouseUp($event)">
+            <div class="container mx-auto max-w-3xl p-4 flex flex-col gap-6 pb-24">
+                <!-- Category Filter -->
+                <section>
+                    <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+                        <button (click)="selectedCategoryId.set(null)"
+                            class="px-3 py-1 rounded-full text-sm font-medium border transition-colors whitespace-nowrap"
+                            [class.bg-white]="!selectedCategoryId()" [class.text-black]="!selectedCategoryId()"
+                            [class.border-transparent]="!selectedCategoryId()"
+                            [class.bg-transparent]="selectedCategoryId()" [class.text-gray-400]="selectedCategoryId()"
+                            [class.border-gray-700]="selectedCategoryId()">
+                            All
+                        </button>
+
+                        <button *ngFor="let cat of categories()" (click)="selectedCategoryId.set(cat.id)"
+                            class="px-3 py-1 rounded-full text-sm font-medium flex items-center gap-2 transition-all border border-transparent whitespace-nowrap"
+                            [style.background-color]="selectedCategoryId() === cat.id ? cat.color : cat.color + '20'"
+                            [style.color]="selectedCategoryId() === cat.id ? 'white' : cat.color"
+                            [class.ring-2]="selectedCategoryId() === cat.id"
+                            [class.ring-offset-2]="selectedCategoryId() === cat.id"
+                            [class.ring-offset-background]="selectedCategoryId() === cat.id">
+                            <span class="material-symbols-rounded text-base">{{ cat.icon }}</span>
+                            {{ cat.name }}
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Unified List -->
+                <section class="flex flex-col gap-3">
+                    <ng-container *ngFor="let item of unifiedItems()">
+                        <app-habit-item *ngIf="item.type === 'habit'" [habit]="item.data" [date]="selectedDate()"
+                            (toggle)="toggleHabit(item.data.id)" data-testid="habit-item"></app-habit-item>
+                        <app-todo-item *ngIf="item.type === 'todo'" [todo]="item.data"></app-todo-item>
+                    </ng-container>
+
+                    <!-- Empty State -->
+                    <div *ngIf="unifiedItems().length === 0" class="text-center py-12 text-gray-500">
+                        <span class="material-symbols-rounded text-4xl mb-2">inbox</span>
+                        <p>No items for this day</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAB Menu Overlay -->
+    <div *ngIf="isFabMenuOpen()" (click)="toggleFabMenu()" class="fixed inset-0 bg-black/50 z-20 transition-opacity">
+    </div>
+
+    <!-- FAB Menu Options -->
+    <div class="fixed bottom-40 right-6 flex flex-col gap-4 items-end z-30 transition-all duration-200"
+        [class.opacity-0]="!isFabMenuOpen()" [class.pointer-events-none]="!isFabMenuOpen()"
+        [class.translate-y-4]="!isFabMenuOpen()">
+
+        <button (click)="onAddTodo()" class="flex items-center gap-3 group">
+            <span
+                class="bg-surface text-white px-3 py-1 rounded-lg text-sm font-medium shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                New Task
+            </span>
+            <div
+                class="w-12 h-12 rounded-full bg-secondary text-white shadow-lg flex items-center justify-center hover:bg-purple-600 transition-colors">
+                <span class="material-symbols-rounded">check_circle</span>
+            </div>
+        </button>
+
+        <button (click)="onAddHabit()" class="flex items-center gap-3 group">
+            <span
+                class="bg-surface text-white px-3 py-1 rounded-lg text-sm font-medium shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                New Habit
+            </span>
+            <div
+                class="w-12 h-12 rounded-full bg-primary text-white shadow-lg flex items-center justify-center hover:bg-blue-600 transition-colors">
+                <span class="material-symbols-rounded">repeat</span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Main Floating Action Button -->
+    <button (click)="toggleFabMenu()" data-testid="fab-btn"
+        class="fixed bottom-24 right-6 w-14 h-14 rounded-full bg-primary shadow-lg flex items-center justify-center text-white hover:bg-blue-600 transition-all active:scale-95 z-50"
+        [class.rotate-45]="isFabMenuOpen()">
+        <span class="material-symbols-rounded text-2xl transition-transform duration-200">add</span>
+    </button>
+
+    <!-- Bottom Navigation -->
+    <app-bottom-nav></app-bottom-nav>
+</div>

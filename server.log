@@ -1,0 +1,967 @@
+(node:11708) ExperimentalWarning: CommonJS module /Users/ag3sd/.nvm/versions/node/v23.2.0/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /Users/ag3sd/.nvm/versions/node/v23.2.0/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+Support for loading ES Module in require() is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Node.js version v23.2.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/previous-releases/.
+(node:11722) ExperimentalWarning: CommonJS module /Users/ag3sd/Projects/Life/node_modules/@angular/cli/src/command-builder/command-module.js is loading ES Module /Users/ag3sd/Projects/Life/node_modules/yargs/helpers/helpers.mjs using require().
+Support for loading ES Module in require() is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 146.67 kB | 
+styles.css          | styles        |  20.15 kB | 
+chunk-6T45QBRQ.js   | -             |  11.41 kB | 
+
+                    | Initial total | 178.23 kB
+
+Lazy chunk files    | Names         |  Raw size
+chunk-FYCXW3C4.js   | calendar      |  12.46 kB | 
+
+Application bundle generation complete. [1.234 seconds] - 2025-11-19T21:49:56.293Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4201/
+  ➜  press h + enter to show help
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names    |  Raw size
+main.js             | main     | 146.75 kB | 
+chunk-COK25HSS.js   | -        |  11.47 kB | 
+
+Lazy chunk files    | Names    |  Raw size
+chunk-KQCKFGK5.js   | calendar |  12.46 kB | 
+
+Application bundle generation complete. [0.543 seconds] - 2025-11-19T21:52:08.047Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 146.86 kB | 
+
+Application bundle generation complete. [0.260 seconds] - 2025-11-19T21:54:21.706Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 146.78 kB | 
+
+Application bundle generation complete. [0.204 seconds] - 2025-11-19T21:54:29.506Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names    |  Raw size
+main.js             | main     | 146.78 kB | 
+chunk-6T45QBRQ.js   | -        |  11.41 kB | 
+
+Lazy chunk files    | Names    |  Raw size
+chunk-FYCXW3C4.js   | calendar |  12.46 kB | 
+
+Application bundle generation complete. [0.079 seconds] - 2025-11-19T21:54:31.426Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 146.87 kB | 
+
+Application bundle generation complete. [0.229 seconds] - 2025-11-19T22:06:14.782Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 147.52 kB | 
+
+Application bundle generation complete. [0.214 seconds] - 2025-11-19T22:06:22.755Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 150.56 kB | 
+
+Application bundle generation complete. [0.379 seconds] - 2025-11-19T22:06:51.091Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: LongPressDirective is not used within the template of HabitItemComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/habits/habit-item/habit-item.ts:11:26:
+[37m      11 │   imports: [CommonModule, [32mLongPressDirective[37m],
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 150.61 kB | 
+
+Application bundle generation complete. [0.190 seconds] - 2025-11-19T22:06:52.940Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 101.09 kB | 
+styles.css          | styles        |  20.95 kB | 
+chunk-I3LGQCK7.js   | -             |   5.74 kB | 
+chunk-5U7DLHK2.js   | -             |   5.70 kB | 
+chunk-NAUDCX4Z.js   | -             |   2.77 kB | 
+chunk-62OCX2QH.js   | -             |   2.34 kB | 
+
+                    | Initial total | 138.58 kB
+
+Lazy chunk files    | Names         |  Raw size
+chunk-IQEXATKG.js   | habit-form    |  44.73 kB | 
+chunk-BLOHSEUH.js   | calendar      |  12.50 kB | 
+chunk-7Z2M3BKV.js   | todo-form     |   8.21 kB | 
+
+Application bundle generation complete. [0.242 seconds] - 2025-11-19T22:07:13.107Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 101.06 kB | 
+
+Application bundle generation complete. [0.241 seconds] - 2025-11-19T22:07:15.168Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 101.74 kB | 
+
+Application bundle generation complete. [0.210 seconds] - 2025-11-19T22:07:17.143Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.177 seconds] - 2025-11-19T22:07:29.964Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitItemComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:65:
+[37m      16 │ ...nt, TodoListComponent, [32mHabitItemComponent[37m, TodoItemComponent, B...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoItemComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:85:
+[37m      16 │ ...onent, HabitItemComponent, [32mTodoItemComponent[37m, BottomNavComponent],
+         ╵                               [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BottomNavComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:104:
+[37m      16 │ ...onent, HabitItemComponent, TodoItemComponent, [32mBottomNavComponent[37m],
+         ╵                                                  [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Unexpected closing tag "main". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.html:91:12:
+[37m      91 │             [32m</main>[37m
+         ╵             [32m~~~~~~~[0m
+
+  Error occurs in the template of component DashboardComponent.
+
+    src/app/features/dashboard/dashboard.ts:17:15:
+[37m      17 │   templateUrl: [32m'./dashboard.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 102.27 kB | 
+styles.css          | styles        |  20.95 kB | 
+chunk-I3LGQCK7.js   | -             |   5.74 kB | 
+chunk-5U7DLHK2.js   | -             |   5.70 kB | 
+chunk-NAUDCX4Z.js   | -             |   2.77 kB | 
+chunk-62OCX2QH.js   | -             |   2.34 kB | 
+
+                    | Initial total | 139.76 kB
+
+Lazy chunk files    | Names         |  Raw size
+chunk-IQEXATKG.js   | habit-form    |  44.73 kB | 
+chunk-BLOHSEUH.js   | calendar      |  12.50 kB | 
+chunk-7Z2M3BKV.js   | todo-form     |   8.21 kB | 
+
+Application bundle generation complete. [0.381 seconds] - 2025-11-20T05:45:42.248Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 102.35 kB | 
+
+Application bundle generation complete. [0.255 seconds] - 2025-11-20T05:45:47.083Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 102.42 kB | 
+
+Application bundle generation complete. [0.275 seconds] - 2025-11-20T05:45:49.174Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 102.50 kB | 
+
+Application bundle generation complete. [0.406 seconds] - 2025-11-20T05:48:34.835Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 103.00 kB | 
+
+Application bundle generation complete. [0.271 seconds] - 2025-11-20T05:48:36.852Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names  |  Raw size
+main.js             | main   | 103.00 kB | 
+styles.css          | styles |  20.98 kB | 
+
+Application bundle generation complete. [0.299 seconds] - 2025-11-20T05:48:48.784Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+Stylesheet update sent to client(s).
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.323 seconds] - 2025-11-20T06:35:14.845Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:161:10:
+[37m      161 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:173:40:
+[37m      173 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:188:10:
+[37m      188 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:197:50:
+[37m      197 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.335 seconds] - 2025-11-20T06:37:02.135Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:167:10:
+[37m      167 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:179:40:
+[37m      179 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:194:10:
+[37m      194 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:203:50:
+[37m      203 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.263 seconds] - 2025-11-20T06:37:04.067Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:167:10:
+[37m      167 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:179:40:
+[37m      179 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:196:10:
+[37m      196 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:205:50:
+[37m      205 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.316 seconds] - 2025-11-20T06:37:59.047Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:167:10:
+[37m      167 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:179:40:
+[37m      179 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:196:10:
+[37m      196 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:205:50:
+[37m      205 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.247 seconds] - 2025-11-20T06:38:01.359Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:167:10:
+[37m      167 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:179:40:
+[37m      179 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:196:10:
+[37m      196 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:205:50:
+[37m      205 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.189 seconds] - 2025-11-20T06:38:01.683Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:168:10:
+[37m      168 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:180:40:
+[37m      180 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:197:10:
+[37m      197 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:206:50:
+[37m      206 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.348 seconds] - 2025-11-20T06:38:55.625Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:169:10:
+[37m      169 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:181:40:
+[37m      181 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:198:10:
+[37m      198 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:207:50:
+[37m      207 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.233 seconds] - 2025-11-20T12:51:00.456Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:166:10:
+[37m      166 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:178:40:
+[37m      178 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:195:10:
+[37m      195 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:204:50:
+[37m      204 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.144 seconds] - 2025-11-20T12:51:01.669Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:164:10:
+[37m      164 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:176:40:
+[37m      176 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:193:10:
+[37m      193 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:202:50:
+[37m      202 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.148 seconds] - 2025-11-20T12:51:15.286Z
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: HabitListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:26:
+[37m      16 │   imports: [CommonModule, [32mHabitListComponent[37m, TodoListComponent, H...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TodoListComponent is not used within the template of DashboardComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:16:46:
+[37m      16 │ ...e, HabitListComponent, [32mTodoListComponent[37m, HabitItemComponent, T...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:164:10:
+[37m      164 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:176:40:
+[37m      176 │       this.allDates.update(dates => [...[32mnewDates[37m, ...dates]);
+          ╵                                         [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7034: Variable 'newDates' implicitly has type 'any[]' in some locations where its type cannot be determined.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:192:10:
+[37m      192 │     const [32mnewDates[37m = [];
+          ╵           [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7005: Variable 'newDates' implicitly has an 'any[]' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.ts:201:50:
+[37m      201 │       this.allDates.update(dates => [...dates, ...[32mnewDates[37m]);
+          ╵                                                   [32m~~~~~~~~[0m
+
+

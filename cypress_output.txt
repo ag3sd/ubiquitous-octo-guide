@@ -1,0 +1,96 @@
+(node:8057) ExperimentalWarning: CommonJS module /Users/ag3sd/.nvm/versions/node/v23.2.0/lib/node_modules/npm/node_modules/debug/src/node.js is loading ES Module /Users/ag3sd/.nvm/versions/node/v23.2.0/lib/node_modules/npm/node_modules/supports-color/index.js using require().
+Support for loading ES Module in require() is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+DevTools listening on ws://127.0.0.1:60028/devtools/browser/4be12195-9477-4092-983c-9a9e5fc5a9a0
+Missing baseUrl in compilerOptions. tsconfig-paths will be skipped
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.5.4                                                                         │
+  │ Browser:        Electron 130 (headless)                                                        │
+  │ Node Version:   v23.2.0 (/Users/ag3sd/.nvm/versions/node/v23.2.0/bin/node)                     │
+  │ Specs:          1 found (dashboard.cy.ts)                                                      │
+  │ Searched:       cypress/e2e/dashboard.cy.ts                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  dashboard.cy.ts                                                                 (1 of 1)
+
+
+  Unified Dashboard
+    1) should display unified list of habits and todos
+    2) should toggle FAB menu and show options
+    3) should navigate to create habit page
+    4) should handle New Task action (placeholder for now)
+
+
+  0 passing (18s)
+  4 failing
+
+  1) Unified Dashboard
+       should display unified list of habits and todos:
+     AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Morning Run' but never did.
+      at Context.eval (webpack://habit-now-clone/./cypress/e2e/dashboard.cy.ts:25:35)
+
+  2) Unified Dashboard
+       should toggle FAB menu and show options:
+     AssertionError: Timed out retrying after 4000ms: Expected to find content: 'New Habit' but never did.
+      at Context.eval (webpack://habit-now-clone/./cypress/e2e/dashboard.cy.ts:35:33)
+
+  3) Unified Dashboard
+       should navigate to create habit page:
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `[data-testid="fab-btn"]`, but never found it.
+      at Context.eval (webpack://habit-now-clone/./cypress/e2e/dashboard.cy.ts:51:11)
+
+  4) Unified Dashboard
+       should handle New Task action (placeholder for now):
+     AssertionError: Timed out retrying after 4000ms: Expected to find element: `[data-testid="fab-btn"]`, but never found it.
+      at Context.eval (webpack://habit-now-clone/./cypress/e2e/dashboard.cy.ts:57:11)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      0                                                                                │
+  │ Failing:      4                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  4                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     17 seconds                                                                       │
+  │ Spec Ran:     dashboard.cy.ts                                                                  │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/ag3sd/Projects/Life/cypress/screenshots/dashboard.cy.ts/Unified Dashboard    (2560x1440)
+      -- should display unified list of habits and todos (failed).png                               
+  -  /Users/ag3sd/Projects/Life/cypress/screenshots/dashboard.cy.ts/Unified Dashboard    (2560x1440)
+      -- should toggle FAB menu and show options (failed).png                                       
+  -  /Users/ag3sd/Projects/Life/cypress/screenshots/dashboard.cy.ts/Unified Dashboard    (2560x1440)
+      -- should navigate to create habit page (failed).png                                          
+  -  /Users/ag3sd/Projects/Life/cypress/screenshots/dashboard.cy.ts/Unified Dashboard    (2560x1440)
+      -- should handle New Task action (placeholder for now) (failed).png                           
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✖  dashboard.cy.ts                          00:17        4        -        4        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✖  1 of 1 failed (100%)                     00:17        4        -        4        -        -  
+

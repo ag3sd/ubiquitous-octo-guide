@@ -1,0 +1,28 @@
+<div class="flex items-center justify-between p-4 mb-3 rounded-2xl bg-surface transition-all active:scale-95 cursor-pointer"
+    [style.border-left]="'4px solid ' + habit.color" appLongPress (longPress)="onEdit()">
+
+    <div class="flex items-center gap-4">
+        <!-- Icon -->
+        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-opacity-10"
+            [style.background-color]="habit.color + '20'">
+            <span class="material-symbols-rounded text-xl" [style.color]="habit.color">
+                {{ habit.icon }}
+            </span>
+        </div>
+
+        <!-- Text -->
+        <div class="flex flex-col">
+            <h3 class="text-base font-medium text-white">{{ habit.title }}</h3>
+            <p class="text-xs text-gray-400" *ngIf="habit.description">{{ habit.description }}</p>
+        </div>
+    </div>
+
+    <!-- Checkbox/Button -->
+    <button (click)="onToggle($event)"
+        class="flex items-center justify-center w-8 h-8 rounded-full border-2 transition-all duration-300 z-10"
+        [style.border-color]="habit.color" [style.background-color]="isCompleted() ? habit.color : 'transparent'">
+        <span class="material-symbols-rounded text-white text-lg" *ngIf="isCompleted()" [@checkAnimation]>
+            check
+        </span>
+    </button>
+</div>

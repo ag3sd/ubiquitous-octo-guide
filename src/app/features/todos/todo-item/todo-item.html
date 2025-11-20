@@ -1,0 +1,23 @@
+<div class="flex items-center justify-between p-3 mb-2 rounded-xl bg-surface group hover:bg-white-5 transition-colors">
+  <div class="flex items-center gap-3 flex-1 cursor-pointer" (click)="onToggle()">
+    <!-- Checkbox -->
+    <div class="w-6 h-6 rounded-full border-2 flex items-center justify-center transition-colors"
+      [class.border-gray-500]="!todo.completed" [class.border-primary]="todo.completed"
+      [class.bg-primary]="todo.completed">
+      <span class="material-symbols-rounded text-white text-sm" *ngIf="todo.completed" [@checkAnimation]>
+        check
+      </span>
+    </div>
+
+    <!-- Text -->
+    <span class="text-base transition-all" [class.text-gray-400]="todo.completed" [class.line-through]="todo.completed">
+      {{ todo.title }}
+    </span>
+  </div>
+
+  <!-- Delete Button -->
+  <button (click)="onDelete()"
+    class="p-2 text-gray-500 hover:text-red-500 opacity-0 group-hover:opacity-100 transition-all">
+    <span class="material-symbols-rounded text-xl">delete</span>
+  </button>
+</div>
